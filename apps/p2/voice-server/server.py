@@ -52,6 +52,8 @@ from aiohttp import WSMsgType, web
 from engines import VOICE_PATTERN, Engine, load_engines
 from segmenter import Segmenter
 
+import utils.transport
+import utils.session
 MODELS = os.environ.get("VOICE_MODELS", "/models")
 TOKEN = os.environ["VOICE_TOKEN"]
 SAMPLE_RATE = 16000

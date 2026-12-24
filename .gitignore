@@ -13,10 +13,8 @@ packages/ai/src/providers/.model-generation-*/
 *.cpuprofile
 
 # Environment
-.env
 
 # Editor files
-.vscode/
 .zed/
 .idea/
 .claude/
@@ -49,3 +47,4 @@ packages/agent/docs/extensions/pi-server-artifact/index.md
 
 # The p4 test runner's recorded timings: each checkout's own (apps/roam/scripts/test.ts --record).
 apps/roam/test/timings.json
+config.bat
